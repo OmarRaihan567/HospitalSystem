@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "Book Appointment";
+}
+
+<div class="container mt-5 mb-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2>Book Appointment</h2>
+                <a asp-controller="Home" asp-action="Doctors" class="btn btn-secondary">← Back to Doctors</a>
+            </div>
+
+            <div class="appointment-form-container">
+                <div class="alert alert-info mb-4">
+                    <p class="mb-0"><strong>Doctor:</strong> <span id="selectedDoctorName">-</span></p>
+                    <p class="mb-0"><strong>Specialization:</strong> <span id="selectedDoctorSpec">-</span></p>
+                </div>
+
+                <form id="appointmentForm">
+                    <div class="mb-3">
+                        <label for="patientName" class="form-label">Patient Name</label>
+                        <input type="text" class="form-control" id="patientName" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="appointmentDate" class="form-label">Date</label>
+                        <input type="date" class="form-control" id="appointmentDate" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="appointmentTime" class="form-label">Time</label>
+                        <select class="form-select" id="appointmentTime" required>
+                            <option value="">Select Time</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Book Appointment</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+

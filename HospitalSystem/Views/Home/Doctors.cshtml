@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Available Doctors";
+}
+
+<div class="container mt-5 mb-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Available Doctors</h2>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">← Back to Home</a>
+    </div>
+
+    <!-- Filters -->
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <input type="text" id="filterName" class="form-control" placeholder="Filter by Doctor Name" onkeyup="filterDoctors()">
+        </div>
+        <div class="col-md-6">
+            <select id="filterSpecialization" class="form-select" onchange="filterDoctors()">
+                <option value="">All Specializations</option>
+                <option value="Cardiology">Cardiology</option>
+                <option value="Dermatology">Dermatology</option>
+                <option value="Neurology">Neurology</option>
+                <option value="Orthopedics">Orthopedics</option>
+                <option value="Pediatrics">Pediatrics</option>
+                <option value="General Practice">General Practice</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Doctors List -->
+    <div id="doctorsList" class="row">
+        <!-- Doctors will be populated here by JavaScript -->
+    </div>
+
+    <!-- Pagination -->
+    <nav aria-label="Page navigation" class="mt-5">
+        <ul class="pagination justify-content-center" id="paginationControls">
+            <!-- Pagination buttons will be populated here -->
+        </ul>
+    </nav>
+</div>
+
+
